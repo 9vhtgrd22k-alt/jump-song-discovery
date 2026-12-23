@@ -1,1 +1,1 @@
-# jump-song-discovery
+# jump-song-discover
